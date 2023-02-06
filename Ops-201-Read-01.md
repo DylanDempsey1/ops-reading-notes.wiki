@@ -1,0 +1,2 @@
+Ops-201d6-Read-01
+System Restore is a feature in Windows that allows users to restore their computer to a previous state. It is used to fix problems with the operating system or installed software without affecting personal files. The article explains how to use System Restore in Windows, including how to access the feature from the Start menu or the Control Panel, how to choose a restore point, and how to confirm the restore process. It also provides information on what to do if System Restore fails and how to turn it off if not needed.
