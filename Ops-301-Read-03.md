@@ -17,7 +17,7 @@ This would mean there are 256 IPv4 addresses in the CIDR block, because the subn
 # What is Network Segmentation and Why Does it Matter?
 
 ### In your own words, describe network segmentation.
-Network segmentation is when different network zones are segmented from each other. It can be thought of as like having file cabinets seperated by  company department. If there was one massive file cabinet for an entire company, it would be much more difficult to sift through to find what you need, and you would constantly be getting in the way of other people. People from marketing would be bumping into people in maintenence. It wouldn't make much sense. 
+Network segmentation is when different network zones are segmented from each other. It can be thought of as like having file cabinets seperated by  company department. If there was one massive file cabinet for an entire company, it would be much more difficult to sift through to find what you need, and you would constantly be getting in the way of other people. People from marketing would be bumping into people in maintenence. It would make little sense. 
 
 ### Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
 No, because of what I stated above.
