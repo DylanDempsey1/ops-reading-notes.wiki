@@ -12,3 +12,5 @@ When NAT runs out of addresses in the pool of available IPs, it may result in th
 
 ### What disadvantage does using NAT pose for routers?
 One disadvantage of using NAT is that it can create complications for routers. Since NAT alters IP addresses, it can interfere with some network protocols and applications that rely on IP addresses. Additionally, NAT can introduce latency and slow down network performance.
+
+Source: [geeksforgeeks.org](https://www.geeksforgeeks.org/network-address-translation-nat/)
