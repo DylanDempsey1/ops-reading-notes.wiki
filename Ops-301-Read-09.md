@@ -41,3 +41,4 @@ Authorization: Ensure you have the proper permission to monitor network traffic,
 Data handling and retention: Establish policies and procedures for handling and retaining captured network data, ensuring that sensitive information is protected and retained only when necessary.
 Purpose and scope: Limit network traffic mirroring to legitimate security purposes and avoid unnecessary or overly invasive monitoring. Define the scope of monitoring to focus on specific security objectives and minimize the impact on users' privacy.
 
+Source: [accedian.com](https://accedian.com/blog/capture-network-traffic-span-vs-tap/)
